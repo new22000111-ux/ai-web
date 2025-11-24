@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "website-manager": {
+      "command": "node",
+      "args": ["src/mcp-server.js"],
+      "description": "MCP Server for AI-powered website management"
+    }
+  }
+}
