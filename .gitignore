@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+.netlify/state.json
+.netlify/cache/
+dist/
+build/
